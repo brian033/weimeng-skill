@@ -16,7 +16,7 @@
 Clone 到你的 Claude Code skills 目錄：
 
 ```bash
-git clone https://github.com/anthropics/weimeng-skill.git ~/.claude/skills/weimeng-skill
+git clone https://github.com/brian033/weimeng-skill.git ~/.claude/skills/weimeng-skill
 ```
 
 ## 崴孟語是什麼？
